@@ -46,7 +46,7 @@
     "dtslint": "github:gcanti/dtslint",
     "fp-ts": "^2.0.0",
     "import-path-rewrite": "github:gcanti/import-path-rewrite",
-    "jest": "^24.3.0",
+    "jest": "^30.2.0",
     "mocha": "^5.2.0",
     "prettier": "^2.0.2",
     "rimraf": "^2.6.3",
